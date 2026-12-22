@@ -1,24 +1,22 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/mintray-site/icon.png"><link rel="stylesheet" href="/mintray-site/style.css"><title>Mintray privacy policy</title></head><body>
 <main><a class="brand" href="/mintray-site/"><img src="/mintray-site/icon.png" alt="">Mintray</a>
 <h1>Privacy policy</h1>
-<p class="note">Last updated 18 December 2026</p>
+<p class="note">Last updated 22 December 2026</p>
 <p class="lead">Your collection stays on your iPhone. When you identify coins, a small cut-out picture of each coin is sent to an AI model, only after you agree. There is no account, no ads and no tracking.</p>
 <h2>Who is responsible</h2>
 <p>Mintray is made by Christian Sj&oslash;beck, Denmark. Contact: <a href="mailto:christian@sjobeckdigital.dk">christian@sjobeckdigital.dk</a>.</p>
 <h2>Your collection and photos</h2>
 <p>The coins you save, their details and your photos are stored on your iPhone. I cannot see them. Deleting the app deletes them.</p>
 <h2>Identifying coins</h2>
-<p>When you identify coins, Mintray cuts each coin out of your photo on the device and sends only those cut-out pictures over an encrypted connection to my identification server, which runs on Cloudflare. The server passes them to Anthropic, the company behind the Claude AI model, and returns the answer. Your whole photo is never sent.</p>
+<p>When you identify coins, Mintray cuts each coin out of your photo on the device and sends only those cut-out pictures over an encrypted connection to an AI relay service that I run on Cloudflare. The relay passes them through fal.ai, an AI routing service, to Anthropic, the company behind the Claude AI model, and returns the answer. Your whole photo is never sent.</p>
 <ul>
-<li>My server does not keep the pictures or the answers.</li>
-<li>Anthropic's terms for its API say that data sent to it is not used to train its models by default and is kept for a limited time (currently up to 30 days) for safety and abuse prevention.</li>
+<li>The relay does not store the pictures, the questions or the answers.</li>
+<li>fal.ai and Anthropic process the pictures under their own terms and privacy policies.</li>
 <li>Cloudflare, as the host, handles the network connection (such as your IP address) to deliver the request.</li>
 </ul>
 <p>The app asks for your agreement before the first time it sends anything, and you can say no and fill in coins yourself.</p>
-<h2>What my server keeps</h2>
-<p>Only a random identifier created on your device and a count of identifications per day (deleted after two days), so that daily limits can be applied. It holds no name, email or photo.</p>
-<h2>Market price ranges</h2>
-<p>For a market price range, the server looks up the coin's country, denomination and year at Numista. No picture is sent to Numista.</p>
+<h2>What my relay keeps</h2>
+<p>For each identification the relay keeps only: a random anonymous account number and a secret (stored as a hash), both made on your iPhone; which model was used, the number of tokens, the cost, whether it succeeded and the time. It holds no name, email or photo. It uses these to apply daily limits and to watch costs.</p>
 <h2>Exchange rates</h2>
 <p>The app downloads reference exchange rates from Frankfurter. The request contains no personal data, but the service sees your IP address like any website.</p>
 <h2>Camera and photos</h2>
